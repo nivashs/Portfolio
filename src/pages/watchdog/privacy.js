@@ -62,6 +62,10 @@ export default function WatchdogPrivacy() {
                   For each transaction: the amount, currency, merchant, date,
                   payment type and last four digits of the card or account.
                 </li>
+                <li>
+                  My answers about each transaction, and the category it has
+                  learned for each merchant.
+                </li>
               </List>
               <p>
                 Before saving email text, Watchdog automatically hides details
@@ -86,14 +90,19 @@ export default function WatchdogPrivacy() {
                 </li>
                 <li>
                   Google Gemini: reads a bank alert only when Watchdog
-                  doesn&apos;t recognise its format, after the details above are
-                  hidden.
+                  doesn&apos;t recognise its format, and suggests a category
+                  from the merchant&apos;s name when it hasn&apos;t learned one
+                  yet. The details above are hidden first.
                 </li>
                 <li>
                   LangSmith: keeps a record of those AI requests, also with
                   those details hidden, so I can fix errors.
                 </li>
-                <li>Telegram: delivers Watchdog&apos;s messages to me.</li>
+                <li>
+                  Telegram: delivers Watchdog&apos;s messages to me, including
+                  each transaction&apos;s amount, merchant, time and last four
+                  digits.
+                </li>
               </List>
             </Section>
 
