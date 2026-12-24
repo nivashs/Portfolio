@@ -67,7 +67,7 @@ const HoundProject = () => (
             citations and data leaks.
           </p>
           <ul aria-label="Technologies used in Hound-AI" className="mt-5 flex list-none flex-wrap gap-2">
-            {["RAG", "Python", "FastAPI", "LangGraph", "Pinecone", "PostgreSQL", "Google Gemini", "Amazon Bedrock", "AWS", "Docker", "GitHub Actions"].map((tech) => (
+            {["RAG", "LLM Evaluation", "Python", "FastAPI", "LangGraph", "LangSmith", "Pinecone", "PostgreSQL", "Google Gemini", "Amazon Bedrock", "AWS EC2", "Amazon S3", "Amazon ECR", "Docker", "GitHub Actions"].map((tech) => (
               <li key={tech} className="rounded-full border border-dark/20 px-3 py-1 text-xs font-medium dark:border-light/25">{tech}</li>
             ))}
           </ul>
