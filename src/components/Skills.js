@@ -2,6 +2,22 @@ import React from "react";
 
 const skillGroups = [
   {
+    title: "AI",
+    skills: [
+      "RAG",
+      "LLM Evaluation",
+      "LangGraph",
+      "LangChain",
+      "LangSmith",
+      "Pinecone",
+      "OpenAI API",
+      "Google Gemini",
+      "Amazon Bedrock",
+      "Tool Calling",
+      "Model Context Protocol",
+    ],
+  },
+  {
     title: "Languages",
     skills: ["Python", "JavaScript", "TypeScript", "C#", "Java", "SQL"],
   },
@@ -10,6 +26,7 @@ const skillGroups = [
     skills: [
       "Django",
       "Django REST Framework",
+      "FastAPI",
       "NestJS",
       "PostgreSQL",
       ".NET",
@@ -25,7 +42,7 @@ const skillGroups = [
   },
   {
     title: "Delivery",
-    skills: ["Git", "Jenkins"],
+    skills: ["Git", "GitHub Actions", "Docker", "Jenkins"],
   },
   {
     title: "Cloud",
