@@ -3,7 +3,7 @@ import Head from "next/head";
 import Link from "next/link";
 
 // Keep this page true: update it, and the date, when Watchdog reads, saves or shares anything new.
-const LAST_UPDATED = "24 December 2026";
+const LAST_UPDATED = "25 December 2026";
 
 const Section = ({ title, children }) => (
   <section className="mt-12">
@@ -71,6 +71,9 @@ export default function WatchdogPrivacy() {
                   transactions.
                 </li>
                 <li>The questions I ask Watchdog, and its answers.</li>
+                <li>
+                  An address for my phone, used only to send it alerts.
+                </li>
               </List>
               <p>
                 Before saving email text, Watchdog automatically hides details
@@ -111,6 +114,10 @@ export default function WatchdogPrivacy() {
                   Telegram: delivers Watchdog&apos;s messages to me, including
                   each transaction&apos;s amount, merchant, time and last four
                   digits.
+                </li>
+                <li>
+                  Expo and Google Firebase: deliver alerts to my phone,
+                  including each transaction&apos;s amount and merchant.
                 </li>
               </List>
             </Section>
