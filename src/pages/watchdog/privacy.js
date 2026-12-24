@@ -96,7 +96,9 @@ export default function WatchdogPrivacy() {
                 </li>
                 <li>
                   LangSmith: keeps a record of those AI requests, also with
-                  those details hidden, so I can fix errors.
+                  those details hidden, and of the steps Watchdog takes for each
+                  transaction, including my answer but not the merchant or
+                  amount, so I can fix errors.
                 </li>
                 <li>
                   Telegram: delivers Watchdog&apos;s messages to me, including
