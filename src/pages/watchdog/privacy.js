@@ -66,6 +66,10 @@ export default function WatchdogPrivacy() {
                   My answers about each transaction, and the category it has
                   learned for each merchant.
                 </li>
+                <li>
+                  My sign-in name for the Watchdog app, and any notes I add to
+                  transactions.
+                </li>
               </List>
               <p>
                 Before saving email text, Watchdog automatically hides details
@@ -92,7 +96,8 @@ export default function WatchdogPrivacy() {
                   Google Gemini: reads a bank alert only when Watchdog
                   doesn&apos;t recognise its format, and suggests a category
                   from the merchant&apos;s name when it hasn&apos;t learned one
-                  yet. The details above are hidden first.
+                  yet, using merchants I&apos;ve already sorted as examples. The
+                  details above are hidden first.
                 </li>
                 <li>
                   LangSmith: keeps a record of those AI requests, also with
