@@ -70,6 +70,7 @@ export default function WatchdogPrivacy() {
                   My sign-in name for the Watchdog app, and any notes I add to
                   transactions.
                 </li>
+                <li>The questions I ask Watchdog, and its answers.</li>
               </List>
               <p>
                 Before saving email text, Watchdog automatically hides details
@@ -97,7 +98,8 @@ export default function WatchdogPrivacy() {
                   doesn&apos;t recognise its format, and suggests a category
                   from the merchant&apos;s name when it hasn&apos;t learned one
                   yet, using merchants I&apos;ve already sorted as examples. The
-                  details above are hidden first.
+                  details above are hidden first. It also reads the questions I
+                  ask about my spending, but not the payments themselves.
                 </li>
                 <li>
                   LangSmith: keeps a record of those AI requests, also with
