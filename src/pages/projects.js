@@ -12,6 +12,7 @@ import { motion } from "framer-motion";
 import TransitionEffect from "@/components/TransitionEffect";
 import ProjectPreview from "@/components/ProjectPreview";
 import DashRegistrationProject from "@/components/DashRegistrationProject";
+import HoundProject from "@/components/HoundProject";
 
 const FramerImage = motion(Image);
 
@@ -214,7 +215,7 @@ const projects = () => {
         <title>Projects | Nivash Sudalaimani</title>
         <meta
           name="description"
-          content="Selected software projects by Nivash Sudalaimani spanning AI student registration, travel planning, mobile education technology, Django, React, and data automation."
+          content="Selected software projects by Nivash Sudalaimani spanning a role-based RAG assistant, AI student registration, travel planning, mobile education technology, Django, React, and data automation."
         />
       </Head>
       <TransitionEffect />
@@ -228,6 +229,9 @@ const projects = () => {
             className="grid w-full grid-cols-12 gap-24 gap-y-32
           xl:gap-x-16 lg:gap-x-8 md:gap-y-24 sm:gap-x-0"
           >
+            <div className="col-span-12">
+              <HoundProject />
+            </div>
             <div className="col-span-12">
               <DashRegistrationProject />
             </div>

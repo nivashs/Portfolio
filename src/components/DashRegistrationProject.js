@@ -11,7 +11,7 @@ const DashRegistrationProject = () => (
   >
     <div className="p-10 lg:p-8 sm:p-5">
       <div className="mb-7 flex flex-wrap items-center justify-between gap-3 text-xs font-semibold uppercase tracking-[0.16em]">
-        <span className="text-primary dark:text-primaryDark">01 / Featured work</span>
+        <span className="text-primary dark:text-primaryDark">02 / Featured work</span>
         <span className="text-dark/60 dark:text-light/60">Mind Stretcher · Education technology</span>
       </div>
 

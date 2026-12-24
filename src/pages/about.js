@@ -112,7 +112,7 @@ const about = () => {
               </div>
               <div className="flex flex-col items-end justify-center xl:items-center">
                 <span className="inline-block text-5xl font-bold dark:text-light/75 md:text-4xl sm:text-3xl xs:text-2xl">
-                  <AnimatedNumbers value={3} />
+                  <AnimatedNumbers value={4} />
                 </span>
                 <h2 className="text-xl font-medium capitalize text-dark/75 dark:text-light/75 xl:text-center md:text-lg sm:text-base xs:text-sm">
                   featured projects
