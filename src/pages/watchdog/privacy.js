@@ -84,9 +84,9 @@ export default function WatchdogPrivacy() {
 
             <Section title="How it's used">
               <p>
-                Only to record and organise my spending and send me updates. It
-                is never sold, used for advertising, or used to train general AI
-                models.
+                Only to record and organise my spending and email, and send me
+                updates. It is never sold, used for advertising, or used to
+                train general AI models.
               </p>
             </Section>
 
@@ -102,7 +102,8 @@ export default function WatchdogPrivacy() {
                   from the merchant&apos;s name when it hasn&apos;t learned one
                   yet, using merchants I&apos;ve already sorted as examples. The
                   details above are hidden first. It also reads the questions I
-                  ask about my spending, but not the payments themselves.
+                  ask about my spending and email, but not the payments
+                  themselves.
                 </li>
                 <li>
                   LangSmith: keeps a record of those AI requests, also with
@@ -111,9 +112,14 @@ export default function WatchdogPrivacy() {
                   amount, so I can fix errors.
                 </li>
                 <li>
+                  Google Gemini also reads the text of my other emails to sort
+                  them, summarise them and find deadlines. Watchdog saves the
+                  summary, not the text.
+                </li>
+                <li>
                   Telegram: delivers Watchdog&apos;s messages to me, including
                   each transaction&apos;s amount, merchant, time and last four
-                  digits.
+                  digits, and those email summaries.
                 </li>
                 <li>
                   Expo and Google Firebase: deliver alerts to my phone,
