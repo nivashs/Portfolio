@@ -13,6 +13,7 @@ import TransitionEffect from "@/components/TransitionEffect";
 import ProjectPreview from "@/components/ProjectPreview";
 import DashRegistrationProject from "@/components/DashRegistrationProject";
 import HoundProject from "@/components/HoundProject";
+import WatchdogProject from "@/components/WatchdogProject";
 
 const FramerImage = motion(Image);
 
@@ -231,6 +232,9 @@ const projects = () => {
           >
             <div className="col-span-12">
               <HoundProject />
+            </div>
+            <div className="col-span-12">
+              <WatchdogProject />
             </div>
             <div className="col-span-12">
               <DashRegistrationProject />
